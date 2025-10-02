@@ -1,0 +1,96 @@
+body{
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+h1{
+    text-align: center;
+    font-size: 3rem;
+    color: royalblue;
+    font-family: cursive;
+
+}
+.text1{
+    text-align: center;
+    font-size: 2rem;
+    color: rgb(214, 49, 113);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+.gameButton{
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+ 
+button{
+    font-size: 5rem;
+    padding: 20px;
+    background-color:pink;
+    border-radius: 70px;
+    border: 2px solid white;
+    box-shadow: 4px 4px 8px rgb(126, 29, 45);
+}
+button:hover{
+    background-color:rgb(226, 45, 75);
+    cursor: pointer;
+    transition: 0.3s;
+}  
+.player{
+    margin-left: 30px;
+    text-align: left;
+    font-size: 2rem;
+    color: rgb(31, 155, 31);
+    font-family:monospace;
+}
+.Computer{
+    margin-left: 30px;
+    text-align: left;
+    font-size: 2rem;
+    color: red;
+    font-family:monospace;
+}
+.result{
+    text-align: center;
+    font-size:2.5em;;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+@media (max-width: 560px) {
+    body{
+        overflow: visible;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+
+    .text1 {
+        font-size: 1.5rem;
+    }
+
+    .gameButton {
+        flex-direction: column; 
+        gap: 15px; 
+        align-items: center;
+    }
+
+    button {
+        font-size: 3rem; 
+        padding: 15px;
+        border-radius: 50px;
+    }
+
+    .player, .Computer {
+        font-size: 1.5rem;
+        margin-left: 10px; 
+    }
+
+    .result {
+        font-size: 2rem;
+    }
+}
+
